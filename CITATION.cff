@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
 type: dataset
 title: "CHRONOS: Frontier AI Evaluation Repository, Evidence Archive & Methodology"
-abstract: "Project CHRONOS is an independent research project developing a transparent methodology for evaluating frontier AI systems using preserved evidence, structured fact extraction, and evidence-backed reporting."
+abstract: "Project CHRONOS is an independent research project conceived and developed by Sirajudeen Seethapathy under TamilOps. It documents a transparent methodology for evaluating frontier AI systems using preserved evidence, structured fact extraction, and evidence-backed reporting."
+notes: "The CHRONOS Three-Layer Evidence Model was first publicly documented in the Project CHRONOS GitHub README on 19 July 2026. Historical publication record: https://github.com/DiasporaBridge-Global/CHRONOS/commit/823d9f1256fb571eb028ba1aa61b841b58b92d03"
 authors:
   - family-names: "Seethapathy"
     given-names: "Sirajudeen"
