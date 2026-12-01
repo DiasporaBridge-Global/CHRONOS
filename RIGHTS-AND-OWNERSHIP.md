@@ -2,6 +2,12 @@
 
 **Original Evidence Owner: Sirajudeen Seethapathy | Project CHRONOS — TamilOps**
 
+## Origin and authorship
+
+Project CHRONOS (TamilOps), including the documented CHRONOS Three-Layer Evidence Model, was conceived and developed by Sirajudeen Seethapathy. The model was first publicly documented in the Project CHRONOS GitHub README on **19 July 2026**, as recorded in the historical commit [Add CHRONOS project README](https://github.com/DiasporaBridge-Global/CHRONOS/commit/823d9f1256fb571eb028ba1aa61b841b58b92d03).
+
+This statement records project authorship and the located publication history of this specific CHRONOS model. It does not assert exclusive ownership over abstract ideas, methods, systems or procedures, and it does not alter any applicable third-party rights or valid permissions already granted under earlier licence terms.
+
 ## Scope
 
 This notice applies to the original CHRONOS-authored material and evidence records in SPEC-001, SPEC-002, SPEC-003 and SPEC-004 in this repository. The specimen archive is closed at these four records. No additional specimens are authorised or planned for this archive.
