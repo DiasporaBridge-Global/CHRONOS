@@ -4,6 +4,10 @@
 
 **Original Evidence Owner: Sirajudeen Seethapathy | Project CHRONOS — TamilOps**
 
+## Origin and first public documentation
+
+Project CHRONOS and its Three-Layer Evidence Model were independently conceived and developed by Sirajudeen Seethapathy under TamilOps. The CHRONOS Three-Layer Evidence Model was first publicly documented in the Project CHRONOS GitHub README on **19 July 2026**. The historical commit records the publication: [Add CHRONOS project README](https://github.com/DiasporaBridge-Global/CHRONOS/commit/823d9f1256fb571eb028ba1aa61b841b58b92d03).
+
 ## CHRONOS in 60 seconds
 
 CHRONOS is an evidence-led approach to evaluating observed AI-system behaviour. It separates what happened from what can be established as fact and what the evaluator concludes. Each case is documented through a traceable evidence record, structured fact extraction, analysis and a classified report.
